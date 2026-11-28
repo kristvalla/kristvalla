@@ -69,10 +69,11 @@ Källor: [pangolin.net/pricing](https://pangolin.net/pricing),
 
 ## Det här behövs
 
-- **En domän** som tillhör föreningen, till exempel kristvalla.se. ⚠️ [om och var den är
-  registrerad]. Under provet används en tillfällig domän som den som sköter provet äger, med
-  DNS hos deSEC (ideell förening i Berlin). Gratis dedyn.io-adresser hos deSEC gick inte att
-  registrera i oktober 2026, och DuckDNS saknar de CNAME-poster som Pangolin kräver.
+- **En domän** som tillhör föreningen: kristvallabygdegard.se, som registreras i föreningens
+  namn. ⚠️ [registrar och registreringsdatum ej kända ännu]. Under provet används en tillfällig
+  domän som den som sköter provet äger, med DNS hos deSEC (ideell förening i Berlin). Gratis
+  dedyn.io-adresser hos deSEC gick inte att registrera i oktober 2026, och DuckDNS saknar de
+  CNAME-poster som Pangolin kräver.
 - **Ett konto hos Pangolin Cloud** under provet. Kontot ska senare tillhöra föreningen.
 - **Programmet Newt** på datorn med tjänsten. Det håller tunneln öppen. Se
   [tjanst/README.md](../../tjanst/README.md).

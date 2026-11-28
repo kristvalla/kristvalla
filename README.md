@@ -9,7 +9,8 @@ ansvarar för innehållet.
 
 > **Status:** ett första utkast är publicerat på
 > [kristvalla.github.io/kristvalla](https://kristvalla.github.io/kristvalla/). Uppgifter som pris
-> och avgift saknas ännu. Domänen är tänkt att bli kristvalla.se.
+> och avgift saknas ännu. Domänen blir kristvallabygdegard.se, registrerad i föreningens
+> namn.
 
 ## Vad sidan ska göra
 
@@ -109,9 +110,9 @@ Sidan publiceras med GitHub Pages direkt från grenen `main`, från repots rot
 3. När ändringen slås ihop med `main` publiceras den automatiskt inom några minuter. Under
    fliken *Actions* syns körningen *pages build and deployment*.
 
-**Egen domän:** när kristvalla.se tillhör föreningen läggs domänen in under *Settings → Pages →
-Custom domain*, och domänens DNS pekas mot GitHub Pages enligt GitHubs anvisning. Kryssa då i
-*Enforce HTTPS*.
+**Egen domän:** när kristvallabygdegard.se är registrerad i föreningens namn läggs domänen in
+under *Settings → Pages → Custom domain*, och domänens DNS pekas mot GitHub Pages enligt GitHubs
+anvisning. Kryssa då i *Enforce HTTPS*.
 
 ## Repot
 
