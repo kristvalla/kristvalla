@@ -25,51 +25,43 @@
     </div>
   </header>
 
-  <main id="innehall" class="innehall">
-    <section class="hero" aria-labelledby="rubrik">
-      <div>
-        <p class="avsandare">Kristvalla Bygdegårdsförening</p>
-        <h1 id="rubrik">Välkommen till Brunnsgården</h1>
-        <p class="ingress">Brunnsgården är bygdegården för hela Kristvalla socken.</p>
-        <div class="knapp-rad">
-          <a class="knapp" href="hyr.html">Hyr bygdegården</a>
-          <a class="knapp ljus" href="medlem.html">Bli medlem</a>
-        </div>
+  <main id="innehall" class="innehall start">
+    <!-- På bred skärm: välkomsttext och kalender till vänster, huset till höger.
+         I mobilen kommer kalendern före bilden, så att det som händer syns tidigt. -->
+    <section class="start-intro" aria-labelledby="rubrik">
+      <h1 id="rubrik">Brunnsgården</h1>
+      <p class="ingress">Bygdegården för hela Kristvalla socken.</p>
+      <div class="knapp-rad">
+        <a class="knapp" href="hyr.html">Hyr bygdegården</a>
+        <a class="knapp ljus" href="medlem.html">Bli medlem</a>
       </div>
     </section>
 
-    <section aria-labelledby="kalendarium">
+    <section class="start-kalender" aria-labelledby="kalendarium">
       <h2 id="kalendarium">Kalendarium</h2>
+      <!-- Så läggs en aktivitet in: en rubrik per månad (h3 class="manad") och en <li> per
+           aktivitet, i datumordning. Äldre aktiviteter tas bort.
+           Om inget är inlagt: ta bort månaderna och skriv
+           <p>Inget är inlagt just nu.</p> ovanför stycket om att mejla. -->
+      <h3 class="manad">Februari 2027</h3>
       <ul class="kalender">
         <li>
-          <p class="datum"><strong>21</strong><span>feb · sön</span></p>
+          <p class="datum"><strong>21</strong><span>söndag</span></p>
           <div>
-            <h3>Årsmöte</h3>
+            <h4>Årsmöte</h4>
             <p>Kl. 18.00 i bygdegården. Alla medlemmar är välkomna.</p>
           </div>
         </li>
       </ul>
-      <p>Vill du ha med en aktivitet? Mejla <a href="mailto:kristvallabgf@asamla.com">kristvallabgf@asamla.com</a>, så lägger
+      <p class="kalender-tips">Vill du ha med en aktivitet? Mejla <a href="mailto:kristvallabgf@asamla.com">kristvallabgf@asamla.com</a>, så lägger
         föreningen in den.</p>
     </section>
 
-    <section aria-labelledby="mer">
-      <h2 id="mer">Mer om bygdegården</h2>
-      <div class="genvagar">
-        <div class="kort">
-          <h3><a href="hyr.html">Hyr bygdegården</a></h3>
-          <p>För fest, minnesstund, kurs eller möte.</p>
-        </div>
-        <div class="kort">
-          <h3><a href="medlem.html">Bli medlem</a></h3>
-          <p>Stöd huset och var med och bestäm.</p>
-        </div>
-        <div class="kort">
-          <h3><a href="om.html">Om föreningen</a></h3>
-          <p>Huset, bygden och föreningen.</p>
-        </div>
-      </div>
-    </section>
+    <figure class="start-bild">
+      <img src="bilder/lokalen/huset-utifran.jpg" width="1000" height="750"
+        alt="Bygdegården Brunnsgården sedd framifrån: ett rött trähus i två våningar med vit veranda, ramp till ingången och en spiraltrappa av metall.">
+      <figcaption>Brunnsgården på Brunnsvägen 23 i Kristvallabrunn.</figcaption>
+    </figure>
   </main>
 
   <footer class="sidfot">
