@@ -52,6 +52,10 @@ det tas bort senare.
 - Det som publiceras läggs in och godkänns av föreningen. Bygg inga funktioner där besökare
   eller andra publicerar direkt utan att föreningen har granskat innehållet först.
 - Förbered gärna innehåll, men markera det som utkast tills någon i föreningen har godkänt det.
+- **Mandat för hemsidan:** styrelsen har gett Christian Broselid (kassör) mandat att utforma
+  hemsidan efter eget huvud (noterat 2026-11-29). Han kan godkänna innehåll och ta beslut om
+  form, text och upplägg utan att frågan går till styrelsen. De hårda reglerna i den här filen
+  gäller ändå.
 
 ### Fakta
 
