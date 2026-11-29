@@ -88,21 +88,38 @@ p { margin: 0 0 1em; }
 .meny a:hover { color: var(--falu); }
 .meny a[aria-current="page"] { color: var(--falu); border-bottom-color: var(--falu); }
 
-/* Inledning: samma uppbyggnad överst på alla sidor.
-   Startsidan använder .hero, övriga sidor .sida-topp. Bild är valfri (.med-bild). */
-.hero, .sida-topp { padding: 3rem 0 .5rem; }
-.hero { padding-top: 3.5rem; }
-.hero h1 { font-size: 3.2rem; max-width: 14ch; }
-.avsandare {
-  margin: 0 0 .6rem; font-size: .85rem; font-weight: 600;
-  text-transform: uppercase; letter-spacing: .1em; color: var(--falu);
-}
+/* Inledning överst på undersidorna. Bild är valfri (.med-bild). */
+.sida-topp { padding: 3rem 0 .5rem; }
 .ingress { font-size: 1.25rem; line-height: 1.5; max-width: 38rem; margin: 0 0 1.25rem; }
-.hero-bild img, .sida-topp-bild img { display: block; width: 100%; border-radius: var(--radie); }
+.sida-topp-bild img { display: block; width: 100%; border-radius: var(--radie); }
 @media (min-width: 52rem) {
-  .hero.med-bild, .sida-topp.med-bild {
+  .sida-topp.med-bild {
     display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;
   }
+}
+
+/* Startsidan. I mobilen: välkomst, kalender, bild. På bred skärm står huset i en egen
+   spalt till höger, så att både välkomsten och kalendern syns utan att man skrollar. */
+.start {
+  display: grid; grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "intro" "kalender" "bild";
+  padding-top: 2rem;
+}
+.start-intro { grid-area: intro; }
+.start-kalender { grid-area: kalender; }
+.start-bild { grid-area: bild; margin: 2.5rem 0 0; }
+.start-bild img { display: block; width: 100%; border-radius: var(--radie); }
+.start h1 { font-size: 3.4rem; margin-bottom: .25rem; }
+.start .ingress { font-size: 1.35rem; }
+.start-kalender h2 { margin-top: 2.5rem; }
+@media (min-width: 52rem) {
+  .start {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    grid-template-areas: "intro bild" "kalender bild";
+    grid-template-rows: auto 1fr;
+    column-gap: 3.5rem; padding-top: 3.5rem;
+  }
+  .start-bild { margin-top: .5rem; }
 }
 
 main { padding-bottom: 4rem; }
@@ -118,23 +135,9 @@ main { padding-bottom: 4rem; }
 .knapp.ljus { background: transparent; color: var(--falu); border: 2px solid var(--falu); }
 .knapp.ljus:hover { background: var(--falu); color: #fff; }
 
-.kort {
-  background: var(--kort); border: 1px solid var(--linje);
-  border-radius: var(--radie); padding: 1.1rem 1.25rem; margin: 0 0 1rem;
-}
-
-.genvagar { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
-.genvagar .kort {
-  margin: 0; padding: .9rem 0 0; background: none; border: 0;
-  border-top: 3px solid var(--falu); border-radius: 0;
-}
-.genvagar h3 { font-size: 1.3rem; }
-.genvagar h3 a { color: var(--text); text-decoration: none; }
-.genvagar h3 a:hover { color: var(--falu); text-decoration: underline; }
-.genvagar p:last-child { margin: 0; }
-
-/* Kalendern */
-.kalender { list-style: none; margin: 0; padding: 0; max-width: 46rem; }
+/* Kalendern: en rubrik per månad (.manad) och en rad per aktivitet */
+.manad { font-size: 1.15rem; color: var(--dampad); margin: 1.5rem 0 .5rem; }
+.kalender { list-style: none; margin: 0 0 1.25rem; padding: 0; max-width: 46rem; }
 .kalender li {
   display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem;
   padding: .9rem 0; border-bottom: 1px solid var(--linje);
@@ -142,10 +145,9 @@ main { padding-bottom: 4rem; }
 .kalender li:first-child { border-top: 1px solid var(--linje); }
 .datum { font-family: var(--serif); color: var(--falu); line-height: 1.2; }
 .datum strong { display: block; font-size: 1.6rem; }
-.datum span { font-size: .9rem; text-transform: lowercase; }
-.kalender h3 { margin: 0 0 .15rem; }
+.datum span { font-size: .9rem; }
+.kalender h4 { font-family: var(--serif); font-size: 1.2rem; line-height: 1.2; margin: 0 0 .15rem; }
 .kalender p { margin: 0; color: var(--dampad); }
-.kalender .datum { color: var(--falu); }
 
 /* Genvägar till delarna på en sida */
 .hopplankar { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 1.5rem; }
@@ -235,7 +237,9 @@ ol.steg li { margin-bottom: .6rem; }
 
 @media (max-width: 40rem) {
   h1 { font-size: 2.1rem; }
-  .hero h1 { font-size: 2.4rem; }
+  .start h1 { font-size: 2.6rem; }
+  .start { padding-top: 1.5rem; }
+  .logga { height: 3.75rem; }
   h2 { margin-top: 2.5rem; }
 }
 @media (max-width: 30rem) {
@@ -248,7 +252,7 @@ ol.steg li { margin-bottom: .6rem; }
 @media print {
   html { font-size: 12pt; }
   body { background: #fff; }
-  .utkast, .meny, .knapp-rad, .hoppa, .genvagar, .hopplankar, .val-lista, .boka-yta { display: none; }
+  .utkast, .meny, .knapp-rad, .hoppa, .start-bild, .hopplankar, .val-lista, .boka-yta { display: none; }
   details { border: 0; }
   details > summary { list-style: none; padding: 0; color: inherit; }
   .sidhuvud, .sidfot { border: 0; }
