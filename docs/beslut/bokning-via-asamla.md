@@ -75,3 +75,13 @@ www.asamla.se.
   uppdatera två kalendrar.
 - Länkarna till de tre bokningsalternativen är inlagda. Priserna kommer från beskrivningarna i
   Asamla, 2026-11-23. ⚠️ verifiera mot det undertecknade protokollet.
+
+## Texten om bokningen på sidan (2026-12-01)
+
+- *Hyr bygdegården* börjar med en kort sammanfattning (pris, tider, plats, stegen). *Så går det till*
+  ligger före valen, så att stegen läses innan man börjar.
+- Stegen är fem: skicka förfrågan, bekräfta e-post (länk från Asamla), föreningen godkänner och svarar
+  (kod till låset), betala med Swish, städa. Det är en förfrågan tills föreningen har godkänt den.
+- Hyresavtalet har inga avbokningsregler, så sidan lovar inte längre att det har det.
+- Ännu inte beslutat, och därför inte ändrat: avbokning, när Swish ska vara betalt, hur
+  medlemsrabatten ges, vilken text som är källa för priset.
