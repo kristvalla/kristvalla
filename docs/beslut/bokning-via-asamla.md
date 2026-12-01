@@ -92,4 +92,5 @@ www.asamla.se.
 - Beslutat 2026-12-01: hyran återbetalas vid avbokning i tid. Medlemspriset är 90 % och visas i
   parentes på sidan: 450, 720 och 1 350 kr. Medlemmen skriver i förfrågan att hen är medlem och föreningen
   tar det beloppet vid godkännandet.
-- Ännu inte beslutat: vilken text som är källa för priset.
+- Priset: hemsidan är källan. Asamlas beskrivningar (vardag kväll, heldag, helg) har samma belopp, även
+  medlemspriset, och ändras samtidigt som sidan. Kontrollerat i Asamla 2026-12-01.
