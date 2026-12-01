@@ -75,3 +75,22 @@ www.asamla.se.
   uppdatera två kalendrar.
 - Länkarna till de tre bokningsalternativen är inlagda. Priserna kommer från beskrivningarna i
   Asamla, 2026-11-23. ⚠️ verifiera mot det undertecknade protokollet.
+
+## Texten om bokningen på sidan (2026-12-01)
+
+- *Hyr bygdegården* börjar med en kort sammanfattning (pris, tider, plats, stegen). *Så går det till*
+  ligger före valen, så att stegen läses innan man börjar.
+- Stegen är fem: skicka förfrågan, bekräfta e-post (länk från Asamla), föreningen godkänner och svarar
+  (kod till låset), betala med Swish, städa. Det är en förfrågan tills föreningen har godkänt den.
+- Hyresavtalet har inga avbokningsregler, så sidan lovar inte längre att det har det.
+- Beslutat 2026-12-01 (kassören): samma villkor för alla alternativ. Bokas minst 1 timme före start och
+  högst 30 dagar före. Avbokning senast 24 timmar före start, hela helgen 7 dagar. Swish betalas
+  efter att föreningen har godkänt förfrågan, inte vid ett visst datum. Hyresavtalet har en ny punkt 3
+  om avbokning. Asamla-inställningarna är ändrade av kassören via förslag.
+- Asamla kan inte begränsa helgen till exakt fre–sön (alla spann inom fre–sön går att boka).
+  Beskrivningen säger "hela helgen" och hänvisar till heldag för en dag. Föreningen avvisar övriga.
+- Beslutat 2026-12-01: hyran återbetalas vid avbokning i tid. Medlemspriset är 90 % och visas i
+  parentes på sidan: 450, 720 och 1 350 kr. Medlemmen skriver i förfrågan att hen är medlem och föreningen
+  tar det beloppet vid godkännandet.
+- Priset: hemsidan är källan. Asamlas beskrivningar (vardag kväll, heldag, helg) har samma belopp, även
+  medlemspriset, och ändras samtidigt som sidan. Kontrollerat i Asamla 2026-12-01.
