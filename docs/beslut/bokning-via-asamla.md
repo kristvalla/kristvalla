@@ -89,5 +89,7 @@ www.asamla.se.
   om avbokning. Asamla-inställningarna är ändrade av kassören via förslag.
 - Asamla kan inte begränsa helgen till exakt fre–sön (alla spann inom fre–sön går att boka).
   Beskrivningen säger "hela helgen" och hänvisar till heldag för en dag. Föreningen avvisar övriga.
-- Ännu inte beslutat: hur medlemsrabatten ges, vilken text som är källa för priset, och om hyran
-  återbetalas vid avbokning i tid.
+- Beslutat 2026-12-01: hyran återbetalas vid avbokning i tid. Medlemspriset är 90 % och visas i
+  parentes på sidan: 450, 720 och 1 350 kr. Medlemmen skriver i förfrågan att hen är medlem och föreningen
+  tar det beloppet vid godkännandet.
+- Ännu inte beslutat: vilken text som är källa för priset.
