@@ -83,5 +83,11 @@ www.asamla.se.
 - Stegen är fem: skicka förfrågan, bekräfta e-post (länk från Asamla), föreningen godkänner och svarar
   (kod till låset), betala med Swish, städa. Det är en förfrågan tills föreningen har godkänt den.
 - Hyresavtalet har inga avbokningsregler, så sidan lovar inte längre att det har det.
-- Ännu inte beslutat, och därför inte ändrat: avbokning, när Swish ska vara betalt, hur
-  medlemsrabatten ges, vilken text som är källa för priset.
+- Beslutat 2026-12-01 (kassören): samma villkor för alla alternativ. Bokas minst 1 timme före start och
+  högst 30 dagar före. Avbokning senast 24 timmar före start, hela helgen 7 dagar. Swish betalas
+  efter att föreningen har godkänt förfrågan, inte vid ett visst datum. Hyresavtalet har en ny punkt 3
+  om avbokning. Asamla-inställningarna är ändrade av kassören via förslag.
+- Asamla kan inte begränsa helgen till exakt fre–sön (alla spann inom fre–sön går att boka).
+  Beskrivningen säger "hela helgen" och hänvisar till heldag för en dag. Föreningen avvisar övriga.
+- Ännu inte beslutat: hur medlemsrabatten ges, vilken text som är källa för priset, och om hyran
+  återbetalas vid avbokning i tid.
