@@ -6,6 +6,30 @@ Förslaget finns på hemsidan som [hyresavtal.html](../../hyresavtal.html). Den 
 bokningsförfrågan måste kryssa i att hen har läst och godkänner avtalet. Tjänsten sparar vilken
 version av avtalet som godkändes (se [tjanst/README.md](../../tjanst/README.md)).
 
+## Ändringar 2026-12-05
+
+Gjorda av kassören (mandat för hemsidan, se [AGENTS.md](../../AGENTS.md)), efter jämförelse med
+Bygdegårdarnas Riksförbunds mall *Hyresavtal – Tillfällig hyresgäst*, version 2021-1, och
+informationsbladet *Att tänka på vid uthyrning*, lästa 2026-12-05.
+
+- **Bokningsavgift 100 kr**, som ingår i priset. Den betalas inte tillbaka vid avbokning, men
+  väl om föreningen inte kan hyra ut. Riksförbundet rekommenderar en bokningsavgift som skydd
+  mot sena avbokningar. ⚠️ Beloppet är en början och kan ändras.
+- **Det här hyr du:** plan 1 under den bokade tiden. Källaren, vindsvåningen och förråden ingår
+  inte. Gäller alla tre bokningsalternativen i Asamla.
+- **Ingen överlåtelse:** bokningen får inte lämnas över till någon annan.
+- **Syftet med hyran:** föreningen får häva avtalet utan återbetalning om hyresgästen har uppgett
+  fel syfte. Bygger på Riksförbundets text om demokratiska värderingar.
+- **Extra kostnader:** onödig utryckning av räddningstjänst eller polis och extra sophämtning.
+  Soporna ska sorteras enligt anvisningarna i lokalen.
+- **Återkommande hyra** har ett eget avtal. Sidan *Hyr bygdegården* säger hur man hör av sig.
+- Sidan *Hyr bygdegården* säger nu under *I korthet* att man godkänner avtalet när man skickar
+  en förfrågan.
+
+Inte med ännu, men finns i Riksförbundets mall: deposition, Stim och Sami, offentlig
+tillställning och fyrverkerier, att föreningens försäkring inte gäller hyresgästens arrangemang,
+och vem som skottar snö och sandar under hyrestiden.
+
 ## Hur avtalet är gjort
 
 Kort och i vardaglig svenska, så att det blir läst. Det tar upp det som andra bygdegårdar har i
