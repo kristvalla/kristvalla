@@ -1,8 +1,7 @@
 # Halvdag och heldag i stället för vardag och helg
 
-> **Status: förslag, 2026-12-06.** Styrelsen diskuterade förslaget på mötet 2026-12-06.
-> ⚠️ Inte beslutat: [datum, protokoll §]. Ändringen publiceras inte förrän styrelsen har
-> beslutat och de nya resurserna finns i Asamla.
+> **Status: publicerat på sidan 2026-12-06.** Styrelsen diskuterade förslaget på mötet
+> 2026-12-06. Resurserna är ändrade i Asamla samma dag. ⚠️ Styrelsens beslut: [datum, protokoll §].
 
 ## Förslaget
 
