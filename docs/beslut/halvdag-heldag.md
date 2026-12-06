@@ -10,8 +10,9 @@ Tillfällig uthyrning har två alternativ, med samma pris alla dagar i veckan:
 
 | Alternativ | Tid | Pris | Medlem (10 % rabatt) |
 |---|---|---:|---:|
-| Halvdag | kl. 08–15 eller kl. 16–23 | 500 kr | 450 kr |
-| Heldag | kl. 08 till midnatt | 800 kr | 720 kr |
+| Halvdag dag | kl. 08–15 | 500 kr | 450 kr |
+| Halvdag kväll | kl. 16–22 | 500 kr | 450 kr |
+| Heldag | kl. 07 till midnatt | 800 kr | 720 kr |
 
 - Den som vill hyra flera dagar bokar en heldag per dag. Helgpaketet (1 500 kr) försvinner, och två
   heldagar kostar 1 600 kr.
@@ -29,9 +30,14 @@ Beloppen är samma nivåer som styrelsen beslutade 2026-11-22 (§ 10.6): 500 kr 
 
 ## I Asamla
 
-Två nya resurser, *Halvdag 08–15 eller 16–23* och *Heldag 08–24*, med godkännande, bokning senast
-en dag före och högst 30 dagar i förväg. De gamla resurserna (vardag kväll, heldag lördag eller
-söndag, helg) stängs för nya bokningar när redan bekräftade bokningar är genomförda.
+- *Vardag kväll* byter namn till *Halvdag kväll 16–22* och går att boka alla dagar.
+- *Heldag lördag/söndag* byter namn till *Heldag 07–24* och går att boka alla dagar.
+- En ny resurs, *Halvdag dag 08–15*, sätts upp likadant som kvällen.
+- Varje resurs har två uthyrningsformer, för medlem och icke-medlem, med var sitt pris. Den som
+  bokar väljer själv.
+- *Helg* stängs för nya bokningar.
+
+Bokningsrutorna för kvällen och heldagen har kvar sina adresser.
 
 ⚠️ verifiera med en provbokning att en bokad halvdag gör heldagen samma dag upptagen, och tvärtom.
 Spärrar Asamla inte mellan två resurser får föreningen avvisa krockar för hand.
