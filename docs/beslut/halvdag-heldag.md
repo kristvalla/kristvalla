@@ -10,7 +10,7 @@ Tillfällig uthyrning har två alternativ, med samma pris alla dagar i veckan:
 | Alternativ | Tid | Pris | Medlem (10 % rabatt) |
 |---|---|---:|---:|
 | Halvdag dag | kl. 08–15 | 500 kr | 450 kr |
-| Halvdag kväll | kl. 16–22 | 500 kr | 450 kr |
+| Halvdag kväll | kl. 15–22 (ändrat från 16–22 2026-12-07) | 500 kr | 450 kr |
 | Heldag | kl. 07 till midnatt | 800 kr | 720 kr |
 
 - Den som vill hyra flera dagar bokar en heldag per dag. Helgpaketet (1 500 kr) försvinner, och två
