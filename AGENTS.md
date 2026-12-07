@@ -37,13 +37,20 @@ det tas bort senare.
 - **Inga externa resurser som avslöjar besökaren.** Typsnitt, skript och bilder ska ligga på
   sidan själv, inte hämtas från t.ex. Google Fonts eller ett CDN. Det är både en GDPR-fråga och
   en driftsäkerhetsfråga.
-- **Det enda undantaget är Asamla** (asamla.se), föreningens system för medlemsregister, bokning
+- **Ett undantag är Asamla** (asamla.se), föreningens system för medlemsregister, bokning
   och administration, som föreningen har valt (styrelsebeslut 2026-11-22, § 8.1). Sidan får
   visa bokning och medlemsanmälan från Asamla, och länka dit. Asamla får ingenting annat än det
-  som en visning av rutan kräver. Inga andra tredjepartstjänster får laddas.
+  som en visning av rutan kräver. Utöver Asamla och GoatCounter (nedan) får inga
+  tredjepartstjänster laddas.
   Texten på sidan ska säga det så här: *"Bokningen och medlemsanmälan visas av Asamla, som är
   föreningens system för medlemmar och bokning. När rutan visas kan Asamla se din IP-adress,
   på samma sätt som när du besöker Asamlas egen webbplats."*
+- **Besöksstatistik med GoatCounter** (beslutat av kassören med mandatet för hemsidan,
+  2026-12-07, se [docs/beslut/besoksstatistik.md](docs/beslut/besoksstatistik.md)). GoatCounter
+  sätter inga cookies, sparar inga IP-adresser och har servrar i EU. Skriptet `js/count.js` ligger
+  på sidan själv. Bara räkneanropet går till `kristvalla.goatcounter.com`. Varje ny sida ska ha
+  samma skriptrad som de andra sidorna och texten om statistiken i sidfoten. Inga andra
+  analysverktyg.
 - **Formulär samlar bara in det som behövs**, och varje formulär ska ha en kort text om vad
   uppgifterna används till och hur länge de sparas.
 
