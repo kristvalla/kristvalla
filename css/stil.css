@@ -44,6 +44,10 @@ h1, h2, h3 {
   line-height: 1.15;
   color: var(--text);
   margin: 0 0 .5em;
+  /* Långa ord som "Säkerhetsinformation" avstavas i stället för att gå utanför en smal skärm. */
+  overflow-wrap: break-word;
+  -webkit-hyphens: auto;
+  hyphens: auto;
 }
 h1 { font-size: 2.6rem; letter-spacing: -.01em; }
 h2 { font-size: 1.7rem; margin-top: 3.25rem; padding-top: 1.1rem; border-top: 1px solid var(--linje); }
@@ -237,6 +241,8 @@ ol.steg li { margin-bottom: .6rem; }
 
 @media (max-width: 40rem) {
   h1 { font-size: 2.1rem; }
+  /* Bokningsrutan från Asamla får hela skärmens bredd i mobilen. */
+  .boka-yta iframe.boka-ram { width: calc(100% + 2.2rem); max-width: none; margin-inline: -1.1rem; border-radius: 0; }
   .start h1 { font-size: 2.6rem; }
   .start { padding-top: 1.5rem; }
   .logga { height: 3.75rem; }
