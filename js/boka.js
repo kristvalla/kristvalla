@@ -1,6 +1,8 @@
 // Bokningen från Asamla på sidan Hyr bygdegården.
 //
-// Besökaren väljer ett hyresalternativ och ser bara den bokningen, i en gemensam yta.
+// Har ytan själv en adress (data-embed) visas den bokningen direkt. Alla hyresalternativ finns
+// då i samma ruta hos Asamla, och besökaren väljer alternativ där. Annars väljer besökaren ett
+// alternativ i listan och ser bara den bokningen, i en gemensam yta.
 // Bokningen från Asamla visas inbäddad. Asamla är föreningens system och kan se besökarens
 // IP-adress, vilket sidan säger. Utan JavaScript syns alternativen som text och besökaren
 // hänvisas till e-post. Se docs/beslut/bokning-via-asamla.md.
@@ -9,8 +11,23 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     var yta = document.getElementById("boka-yta");
+    if (!yta) return;
+
+    // En enda ruta för alla alternativ.
+    var direkt = yta.getAttribute("data-embed");
+    if (direkt) {
+      if (direkt.indexOf(ASAMLA + "/embed/") !== 0) return;
+      var ram = document.createElement("iframe");
+      ram.className = "boka-ram";
+      ram.title = yta.getAttribute("data-titel") || "Bokning";
+      ram.setAttribute("allow", "payment");
+      ram.src = direkt;
+      yta.insertBefore(ram, yta.firstChild);
+      return;
+    }
+
     var poster = document.querySelectorAll(".val-lista li[data-embed]");
-    if (!yta || !poster.length) return;
+    if (!poster.length) return;
 
     var knappar = [];
 
