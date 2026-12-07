@@ -32,7 +32,8 @@ besökarens IP-adress. Det är godtaget, eftersom Asamla är föreningens levera
 och bokning. Undantaget står i [AGENTS.md](../../AGENTS.md), och sidan säger det med
 standardtexten där. Det finns ett personuppgiftsbiträdesavtal, se nedan.
 
-- Varje bokningsalternativ visas som en ruta. Koden finns i [js/boka.js](../../js/boka.js).
+- Alla hyresalternativ finns i en ruta, och besökaren väljer alternativ i den (ändrat
+  2026-12-07, se [halvdag-heldag.md](halvdag-heldag.md)). Koden finns i [js/boka.js](../../js/boka.js).
 - Rutan visas i kompakt läge: adressen slutar med `?compact=1` (besked från Asamlas support,
   2026-11-24). Utan det börjar rutan med en stor banner och en beskrivning, och formuläret
   ligger långt ner (1 250 px i stället för 525–630 px). Rutan får också `allow="payment"`, som
@@ -42,7 +43,7 @@ standardtexten där. Det finns ett personuppgiftsbiträdesavtal, se nedan.
   höjd) med en kontroll av avsändaren.
 - En liten länk under valen till Asamlas egen sida lades in 2026-11-23 som tillfällig lösning,
   och togs bort 2026-11-24 när kompakt läge fanns.
-- Utan JavaScript visas länkar till de tre bokningarna på Asamlas egen sida, och en hänvisning
+- Utan JavaScript visas en länk till bokningen på Asamlas egen sida, och en hänvisning
   till e-post.
 - Vi använder inte Asamlas eget skript `embed.js`. `js/boka.js` gör samma sak, att ändra rutans
   höjd, och godtar bara svar från Asamla.

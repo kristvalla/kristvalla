@@ -29,17 +29,15 @@ Beloppen är samma nivåer som styrelsen beslutade 2026-11-22 (§ 10.6): 500 kr 
 
 ## I Asamla
 
-- *Vardag kväll* byter namn till *Halvdag kväll 16–22* och går att boka alla dagar.
-- *Heldag lördag/söndag* byter namn till *Heldag 07–24* och går att boka alla dagar.
-- En ny resurs, *Halvdag dag 08–15*, sätts upp likadant som kvällen.
-- Varje resurs har två uthyrningsformer, för medlem och icke-medlem, med var sitt pris. Den som
-  bokar väljer själv.
-- *Helg* stängs för nya bokningar.
+Först (2026-12-06) blev det tre resurser: *Halvdag dag 08–15*, *Halvdag kväll 16–22* och
+*Heldag 07–24*. En provning 2026-12-07 visade att Asamla inte spärrar mellan resurser: med en
+bokad kväll visades heldagen samma dag som ledig.
 
-Bokningsrutorna för kvällen och heldagen har kvar sina adresser.
-
-⚠️ verifiera med en provbokning att en bokad halvdag gör heldagen samma dag upptagen, och tvärtom.
-Spärrar Asamla inte mellan två resurser får föreningen avvisa krockar för hand.
+Därför samlas allt i en resurs, den som tidigare hette *Halvdag kväll 16–22*. Den har
+hyresalternativen halvdag dag, halvdag kväll och heldag, vart och ett för medlem och icke-medlem.
+Alla bokningar räknas då mot samma lokal, så en bokad kväll gör heldagen upptagen. Asamlas
+support föreslog upplägget och hjälper till att slå ihop (2026-12-07). De andra resurserna
+(Halvdag dag, Heldag och Helg) tas bort.
 
 ## På sidan
 
