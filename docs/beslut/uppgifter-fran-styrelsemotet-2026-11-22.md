@@ -16,7 +16,7 @@ inte lagts in.
 | Bli medlem | Medlemsavgiften 2026 är 75 kr och frivillig. Avgiften för 2027 beslutas på årsmötet | § 8.3 |
 | Bli medlem | Länk till anmälan hos Asamla. Länken är offentlig och står i föreningens tryckta folder | Folder inför julmarknaden 2026-11-21 |
 | Hyr bygdegården | Nivåerna 500 kr (vardag kväll), 800 kr (helgdag) och 1 500 kr (helgpris), 10 % rabatt för medlemmar | § 10.6 |
-| Om föreningen | Årsmöte söndag 2027-02-21 kl. 18.00 | § 11.1 |
+| Om föreningen | Årsmöte söndag 2027-02-21 kl. 18.00. Ändrat till kl. 17.00 som i Asamlas kallelse (kassören 2026-12-08) | § 11.1 |
 
 ## Det som är oklart
 
