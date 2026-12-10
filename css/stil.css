@@ -260,6 +260,9 @@ ol.steg li { margin-bottom: .6rem; }
   background: var(--kort); border: 2px solid var(--falu); border-left-width: 8px;
   border-radius: var(--radie);
 }
+/* Rubriken på sidan /stod avstavas inte ("be-höver"). */
+.stod h1 { -webkit-hyphens: manual; hyphens: manual; }
+.stod .sida-topp { padding-top: 2rem; }
 .elkris h2 { margin: 0 0 .6rem; padding: 0; border: 0; color: var(--falu); font-size: 1.9rem; }
 .elkris-swish { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin: 1.25rem 0 0; }
 .swish-qr { display: flex; align-items: center; gap: 1rem; margin: 0; max-width: 26rem; }
