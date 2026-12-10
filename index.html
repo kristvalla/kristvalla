@@ -25,6 +25,34 @@
   </header>
 
   <main id="innehall" class="innehall start">
+    <!-- Tillfällig banner om elkrisen, december 2026. Ta bort hela <section> när den inte
+         behövs längre. Länka från Facebook till https://kristvallabygdegard.se/#stod
+         I mobilen visas en knapp som öppnar Swish, på datorskärm och papper en QR-kod. -->
+    <section class="elkris" id="stod" aria-labelledby="elkris-rubrik">
+      <h2 id="elkris-rubrik">Brunnsgården behöver din hjälp</h2>
+      <!-- Källa till beloppet: elhandelsfakturan för november 2026, uppgift från kassören 2026-12-10. -->
+      <p>De höga elpriserna slår hårt mot föreningen. Bara elhandelsfakturan för november
+        blev 8&nbsp;764&nbsp;kronor, och december väntas bli dyrare. Just nu har vi inga
+        bokningar av bygdegården.</p>
+      <p>Du kan hjälpa till genom att hyra bygdegården, bli medlem eller ge en gåva. Stort som
+        smått, varje krona gör skillnad.</p>
+      <div class="elkris-swish">
+        <a class="knapp swish-knapp" href="swish://payment?data=%7B%22version%22%3A1%2C%22payee%22%3A%7B%22value%22%3A%221237174303%22%7D%2C%22message%22%3A%7B%22value%22%3A%22G%C3%A5va%22%2C%22editable%22%3Atrue%7D%7D">Ge en gåva med Swish</a>
+        <figure class="swish-qr">
+          <img src="bilder/swish-gava.png" width="600" height="600"
+            alt="QR-kod för Swish till föreningen, med meddelandet Gåva.">
+          <figcaption>Skanna koden med Swish-appen. Numret och meddelandet är ifyllda, du väljer
+            beloppet själv.</figcaption>
+        </figure>
+        <p class="swish-nummer">Swish: <strong>123&nbsp;717&nbsp;43&nbsp;03</strong><br>
+          Märk betalningen ”Gåva”.</p>
+      </div>
+      <div class="knapp-rad">
+        <a class="knapp ljus" href="hyr.html">Hyr bygdegården</a>
+        <a class="knapp ljus" href="medlem.html">Bli medlem</a>
+      </div>
+    </section>
+
     <!-- På bred skärm: välkomsttext och kalender till vänster, huset till höger.
          I mobilen kommer kalendern före bilden, så att det som händer syns tidigt. -->
     <section class="start-intro" aria-labelledby="rubrik">
