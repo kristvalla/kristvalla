@@ -254,15 +254,12 @@ ol.steg li { margin-bottom: .6rem; }
   dl.fakta dd { margin-bottom: .5rem; }
 }
 
-/* Tillfällig banner om elkrisen på startsidan (december 2026). Tas bort med sektionen. */
+/* Tillfällig banner om stöd till föreningen på startsidan (december 2026). Tas bort med sektionen. */
 .elkris {
   grid-area: elkris; margin: 0 0 2.5rem; padding: 1.25rem 1.25rem 1.5rem;
   background: var(--kort); border: 2px solid var(--falu); border-left-width: 8px;
   border-radius: var(--radie);
 }
-/* Rubriken på sidan /stod avstavas inte ("be-höver"). */
-.stod h1 { -webkit-hyphens: manual; hyphens: manual; }
-.stod .sida-topp { padding-top: 2rem; }
 .elkris h2 { margin: 0 0 .6rem; padding: 0; border: 0; color: var(--falu); font-size: 1.9rem; }
 .elkris-swish { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin: 1.25rem 0 0; }
 .swish-qr { display: flex; align-items: center; gap: 1rem; margin: 0; max-width: 26rem; }
@@ -271,7 +268,6 @@ ol.steg li { margin-bottom: .6rem; }
 .swish-nummer { margin: 0; font-size: 1.1rem; }
 .swish-nummer strong { font-size: 1.35rem; white-space: nowrap; }
 .swish-knapp { display: none; font-size: 1.2rem; padding: .9rem 1.4rem; }
-.elkris .knapp-rad { margin-top: 1.25rem; }
 /* I mobil och surfplatta går QR-koden inte att skanna med samma enhet. Där visas i stället
    en knapp som öppnar Swish-appen. På datorskärm och papper visas QR-koden. */
 @media screen and (max-width: 40rem), screen and (hover: none) and (pointer: coarse) {

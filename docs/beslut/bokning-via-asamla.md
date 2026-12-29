@@ -83,11 +83,19 @@ www.asamla.se.
   ligger före valen, så att stegen läses innan man börjar.
 - Stegen är fem: skicka förfrågan, bekräfta e-post (länk från Asamla), föreningen godkänner och svarar
   (kod till låset), betala med Swish, städa. Det är en förfrågan tills föreningen har godkänt den.
+- Ändrat 2026-12-29: städningen är inte längre ett steg i bokningen. Den står i en egen punkt under
+  *I korthet* och under *Rabatt, städning och villkor*.
+- Beslutat 2026-12-29 (kassören): koden till låset skickas när hyran är betald, inte redan när
+  förfrågan godkänns. Det är nu det femte och sista steget. Asamla skickar ingen kod, så
+  föreningen måste mejla den själv när betalningen har kommit in.
 - Hyresavtalet har inga avbokningsregler, så sidan lovar inte längre att det har det.
 - Beslutat 2026-12-01 (kassören): samma villkor för alla alternativ. Bokas minst 1 timme före start och
   högst 30 dagar före. Avbokning senast 24 timmar före start, hela helgen 7 dagar. Swish betalas
   efter att föreningen har godkänt förfrågan, inte vid ett visst datum. Hyresavtalet har en ny punkt 3
   om avbokning. Asamla-inställningarna är ändrade av kassören via förslag.
+- Ändrat 2026-12-29 (kassören): bokningsavgiften är borttagen, och hela hyran betalas tillbaka vid
+  avbokning före start. Gränsen för avbokning i Asamla
+  sänks från 24 till 0 timmar.
 - Ändrat 2026-12-04 (kassören): bokas senast en dag före start, i stället för 1 timme. Högst 30 dagar
   före gäller som förut. ⚠️ Asamla måste ställas in på samma sätt (minsta framförhållning 1 dag).
 - Asamla kan inte begränsa helgen till exakt fre–sön (alla spann inom fre–sön går att boka).
