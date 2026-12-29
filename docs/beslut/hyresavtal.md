@@ -30,6 +30,14 @@ Inte med ännu, men finns i Riksförbundets mall: deposition, Stim och Sami, off
 tillställning och fyrverkerier, att föreningens försäkring inte gäller hyresgästens arrangemang,
 och vem som skottar snö och sandar under hyrestiden.
 
+## Ändringar 2026-12-29
+
+Gjorda av kassören:
+
+- Koden till låset skickas när hyran är betald.
+- Högst 50 personer är bekräftat, så ordet "preliminär" är borttaget.
+- Språket i punkt 6 om demokratiska värderingar är rättat.
+
 ## Hur avtalet är gjort
 
 Kort och i vardaglig svenska, så att det blir läst. Det tar upp det som andra bygdegårdar har i
