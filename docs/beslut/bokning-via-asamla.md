@@ -93,6 +93,8 @@ www.asamla.se.
   högst 30 dagar före. Avbokning senast 24 timmar före start, hela helgen 7 dagar. Swish betalas
   efter att föreningen har godkänt förfrågan, inte vid ett visst datum. Hyresavtalet har en ny punkt 3
   om avbokning. Asamla-inställningarna är ändrade av kassören via förslag.
+- Ändrat 2026-12-29 (kassören): bokningsavgiften är borttagen, och hela hyran betalas tillbaka vid
+  avbokning före start. Gränsen på 24 timmar finns kvar i Asamla. Den som avbokar senare mejlar.
 - Ändrat 2026-12-04 (kassören): bokas senast en dag före start, i stället för 1 timme. Högst 30 dagar
   före gäller som förut. ⚠️ Asamla måste ställas in på samma sätt (minsta framförhållning 1 dag).
 - Asamla kan inte begränsa helgen till exakt fre–sön (alla spann inom fre–sön går att boka).

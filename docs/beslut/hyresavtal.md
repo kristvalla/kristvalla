@@ -37,6 +37,9 @@ Gjorda av kassören:
 - Koden till låset skickas när hyran är betald.
 - Högst 50 personer är bekräftat, så ordet "preliminär" är borttaget.
 - Språket i punkt 6 om demokratiska värderingar är rättat.
+- Bokningsavgiften på 100 kr är borttagen. Den som avbokar före start får tillbaka hela hyran, även
+  om det är mindre än 24 timmar kvar. Skälet är att föreningen har få bokningar och vill ha enkla
+  och generösa villkor.
 
 ## Hur avtalet är gjort
 
